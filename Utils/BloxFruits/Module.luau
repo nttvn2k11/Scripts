@@ -2783,7 +2783,7 @@ end
 -- MENU (BLACK THEME)
 -- ============================================
 do
-	local Menu = a:Import"Menu"()
+	local Menu = a:Import"Menu"
 	local UI = Menu:New("Redz Hub - Blox Fruits")
 
 	local TabMain = UI:AddTab("Main")

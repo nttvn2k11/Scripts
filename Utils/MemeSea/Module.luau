@@ -221,7 +221,7 @@ D:Start()
 -- MENU (BLACK THEME) (Meme Sea)
 -- ============================================
 do
-	local Menu = (a:Import"Menu")()
+	local Menu = (a:Import"Menu")
 	local UI = Menu:New("Redz Hub - Meme Sea")
 
 	local TabMain = UI:AddTab("Main")
