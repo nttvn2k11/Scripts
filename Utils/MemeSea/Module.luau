@@ -4,7 +4,7 @@ assert(type(a.Import)=="function","Import not found")
 
 local f=(getgenv or getrenv or getfenv)()
 
-local b=f.game
+local b=f.game or game
 local c=b:GetService("Players")
 local d=b:GetService("ReplicatedStorage")
 local e=b:GetService("Workspace")
