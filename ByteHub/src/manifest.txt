@@ -1,0 +1,59 @@
+# core/ui_lib: self-contained Fluent-compatible UI library (no remote loads)
+core/ui_lib.lua
+# Byte Hub - build order (top to bottom)
+# bootstrap: player/gui, UI window/Tabs registry (Fluent bundled in ui_lib.lua)
+bootstrap.lua
+# core/scope_open: opens the scoped UI block (was line 55)
+core/scope_open.lua
+# core/quests: place ids, anti-ban/anti-AFK, sea flags, CheckLevel, monster/area tables, CheckBossQuest
+core/quests.lua
+# core/material: MaterialMon (material farm targets)
+core/material.lua
+# esp/chams: all chams/ESP renderers and mob/sea/npc ESP loops
+esp/chams.lua
+# core/tween: Tween/Tween2/toTarget/toTargetP/CancelTween, Com/BTP/BTPZ, ship/boat tweens
+core/tween.lua
+# core/combat: combat hooks, AttackNoCoolDown, abilities, to()/toTarget helpers
+core/combat.lua
+# ui/farm_main: close-ui button, main farm toggles, mastery/bone/cake farms
+ui/farm_main.lua
+# core/scope_close: closes the scoped UI block (was line 3295)
+core/scope_close.lua
+# ui/farm_sea_1: ectoplasm/boss/material/kitsune farms + random azure
+ui/farm_sea_1.lua
+# ui/farm_sea_2: rough sea/sail boat/noclip/speed boat/sea monster/elite hunter
+ui/farm_sea_2.lua
+# ui/farm_sea_3: sea beast/auto W/mirage/tween gear/lock moon
+ui/farm_sea_3.lua
+# ui/farm_sea_4: items/hallow/yama/tushita/holy/factory/cake v2/haki color/evo race
+ui/farm_sea_4.lua
+# ui/settings: settings, skill toggles, farm distance sliders
+ui/settings.lua
+# ui/status: server/client/moon/kitsune/mirage status panels
+ui/status.lua
+# ui/stats: auto stat point toggles
+ui/stats.lua
+# ui/player: player list, teleport/spectate, aimbot/FOV, no-clip/speed/pvp
+ui/player.lua
+# ui/teleport: world teleport buttons + island dropdown
+ui/teleport.lua
+# ui/fruit: fruit shop/store/collect toggles
+ui/fruit.lua
+# ui/fruit_esp: fruit ESP toggles and refresh loop
+ui/fruit_esp.lua
+# ui/raid: raid chips/start/kill-aura/next-island/awake/get fruit/move to lab
+ui/raid.lua
+# ui/raid_law: auto raid law (microchip/Order)
+ui/raid_law.lua
+# ui/race: RaceV4 buttons/auto trial all races
+ui/race.lua
+# ui/race_train: auto train/ancient quest + soul guitar farm
+ui/race_train.lua
+# ui/shop: shop buttons (haki, fighting styles, items)
+ui/shop.lua
+# ui/misc: team/open UI/troll/auto-rejoin buttons
+ui/misc.lua
+# ui/kaitun: auto show items (Kaitun cap) UI
+ui/kaitun.lua
+# ui/day_hop: day/no-fog, full-moon/mirage server hop, final notify
+ui/day_hop.lua
